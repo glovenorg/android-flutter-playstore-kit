@@ -1,0 +1,40 @@
+# Secrets & Android signing keys (NEVER commit to a public repo!)
+*.jks
+*.keystore
+*.p12
+*.pepk
+key.properties
+local.properties
+.env
+.env.*
+secrets/
+
+# Build outputs & caches
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.aab
+*.apk
+*.symbols
+.gradle/
+dist/
+out/
+
+# Generated test workspace artifacts
+test-output/
+tmp/
+*.zip
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml

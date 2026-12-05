@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Legal &amp; Privacy Center</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f8fafc;
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--bg);
+      color: #fff;
+      padding: 3rem 1.25rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.5rem; font-size: 2rem; }
+    header p { margin: 0; color: #cbd5e1; }
+    main {
+      max-width: 820px;
+      margin: -1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    a.btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.65rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-right: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    a.btn.secondary {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Android Apps Legal &amp; Privacy Center</h1>
+    <p>Official Privacy Policy and Data Deletion documentation for Google Play Store applications.</p>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Developer Compliance Pages</h2>
+      <p>
+        Each published Android application maintains a transparent Privacy Policy and Data Deletion guide
+        aligned with Google Play User Data Policy, GDPR, and COPPA requirements.
+      </p>
+      <a class="btn" href="./privacy-policy.html">Default Privacy Policy</a>
+      <a class="btn secondary" href="./data-deletion.html">Data Deletion Instructions</a>
+    </div>
+    <div class="card">
+      <h2>Generating App-Specific Policies</h2>
+      <p>
+        Use <code>scripts/generate-privacy-policy.ps1</code> to create an app-specific page under
+        <code>docs/&lt;app-slug&gt;/privacy-policy.html</code> and push to GitHub Pages before submitting
+        your app in Google Play Console.
+      </p>
+    </div>
+  </main>
+  <footer>
+    Hosted on GitHub Pages for Google Play compliance.
+  </footer>
+</body>
+</html>
